@@ -40,5 +40,76 @@
     ],
     "file": "data/stories/oblaan/chapters/chapter-01.md",
     "chaptersFile": "data/stories/oblaan/chapters.json"
+  },
+  {
+    "id": "the-keeper",
+    "type": "fanfic",
+    "title": {
+      "en": "The Keeper: Legacy",
+      "ru": "Хранитель: Наследие"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "characters": [
+      "juliette-stewart",
+      "sebastian-sallow",
+      "ominis-gaunt",
+      "natsai-onai",
+      "poppy-sweeting",
+      "samantha-dale",
+      "alice-kane",
+      "maggie-turner",
+      "garreth-weasley",
+      "amit-thakkar",
+      "everett-clopton",
+      "anne-sallow",
+      "professor-fig",
+      "professor-weasley",
+      "percival-rackham",
+      "charles-roolwood",
+      "niamh-fitzgerald",
+      "san-bakar",
+      "isidora-morganach",
+      "sirona-ryan",
+      "ranrok",
+      "victor-rookwood",
+      "theophilus-harlow",
+      "solomon-sallow"
+    ],
+    "pairings": [],
+    "date": "2026-12-01",
+    "previewCover": "",
+    "cover": {
+      "en": "data/system/empty-picture.png",
+      "ru": "data/system/empty-picture.png"
+    },
+    "banner": "data/system/empty-picture.png",
+    "description": {
+      "en": "Having grown up in an orphanage, Juliet Stewart never dreamed she would be more than an ordinary witch, much less the wielder of a rare gift: Ancient Magic. Arriving at Hogwarts changes everything. In Professor Fig she finds the steady ground she has always needed, and in Sebastian Sallow—something that unravels every carefully laid calculation. Only every bond carries a cost, and she realizes too late that the greatest danger isn’t only outside the castle walls, but in the people she lets too close.",
+      "ru": "Джульетта Стюарт, всю жизнь прожившая в приюте, даже подумать не могла, что окажется не просто волшебницей, а обладательницей редкой силы — древней магии. Её поступление в Хогвартс меняет всё: в своём наставнике профессоре Фиге она находит ту опору, которой ей так не хватало, а в Себастьяне Сэллоу — чувство, перед которым бессильны любые расчёты. Вот только за каждую привязанность здесь приходится платить, и слишком поздно становится ясно, что опасность таится не только за стенами замка, но и в тех, кому ты позволил подойти слишком близко."
+    },
+    "genres": [
+      "Fantasy",
+      "Angst",
+      "Drama",
+      "Romance",
+      "Adventure",
+      "Mystery"
+    ],
+    "status": "in-progress",
+    "chapters": 1,
+    "rating": "PG-13",
+    "warnings": [
+      "References to violence",
+      "Violence",
+      "Battles",
+      "References to death",
+      "Minor Character Death",
+      "OFC"
+    ],
+    "file": "data/stories/the-keeper/chapters/chapter-01.md",
+    "chaptersFile": "data/stories/the-keeper/chapters.json"
   }
 ]

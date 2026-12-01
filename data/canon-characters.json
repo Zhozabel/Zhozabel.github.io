@@ -1675,5 +1675,369 @@
     },
     "portrait": "",
     "file": ""
+  },
+  {
+    "id": "professor-fig",
+    "name": {
+      "en": "Professor Fig",
+      "ru": "Профессор Фиг"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "professor-sharp",
+    "name": {
+      "en": "Professor Sharp",
+      "ru": "Профессор Шарп"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "professor-hecat",
+    "name": {
+      "en": "Professor Hecat",
+      "ru": "Профессор Гекат"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "professor-ronen",
+    "name": {
+      "en": "Professor Ronen",
+      "ru": "Профессор Ронен"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "professor-weasley",
+    "name": {
+      "en": "Professor Weasley",
+      "ru": "Профессор Уизли"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "professor-black",
+    "name": {
+      "en": "Professor Black",
+      "ru": "Профессор Блэк"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "madam-kogawa",
+    "name": {
+      "en": "Madam Kogawa",
+      "ru": "Мадам Когава"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "sebastian-sallow",
+    "name": {
+      "en": "Sebastian Sallow",
+      "ru": "Себастьян Сэллоу"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "ominis-gaunt",
+    "name": {
+      "en": "Ominis Gaunt",
+      "ru": "Оминимс Гонт"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "garreth-weasley",
+    "name": {
+      "en": "Garreth Weasley",
+      "ru": "Гаррет Уизли"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "everett-clopton",
+    "name": {
+      "en": "Everett Clopton",
+      "ru": "Эверет Клоптон"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "natsai-onai",
+    "name": {
+      "en": "Natsai Onai",
+      "ru": "Натсай Онай"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "poppy-sweeting",
+    "name": {
+      "en": "Poppy Sweeting",
+      "ru": "Поппи Свитинг"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "samantha-dale",
+    "name": {
+      "en": "Samantha Dale",
+      "ru": "Саманта Дейл"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "amit-thakkar",
+    "name": {
+      "en": "Amit Thakkar",
+      "ru": "Амит Таккар"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "leander-prewett",
+    "name": {
+      "en": "Leander Prewett",
+      "ru": "Леандер Пруэтт"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "imelda-reyes",
+    "name": {
+      "en": "Imelda Reyes",
+      "ru": "Имельда Рейес"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "sirona-ryan",
+    "name": {
+      "en": "Sirona Ryan",
+      "ru": "Сирона Райан"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "anne-sallow",
+    "name": {
+      "en": "Anne Sallow",
+      "ru": "Анна Сэллоу"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "solomon-sallow",
+    "name": {
+      "en": "Solomon Sallow",
+      "ru": "Соломон Сэллоу"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "percival-rackham",
+    "name": {
+      "en": "Percival Rackham",
+      "ru": "Персиваль Рэкхем"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "charles-roolwood",
+    "name": {
+      "en": "Charles Rookwood",
+      "ru": "Чарльз Руквуд"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "niamh-fitzgerald",
+    "name": {
+      "en": "Niamh Fitzgerld",
+      "ru": "Ниам Фицджеральд"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "san-bakar",
+    "name": {
+      "en": "San Bakar",
+      "ru": "Сан Бакар"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "isidora-morganach",
+    "name": {
+      "en": "Isidora Morganach",
+      "ru": "Исидора Морганах"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "ranrok",
+    "name": {
+      "en": "Ranrok",
+      "ru": "Ранрок"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "victor-rookwood",
+    "name": {
+      "en": "Victor Rookwood",
+      "ru": "Виктор Руквуд"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "theophilus-harlow",
+    "name": {
+      "en": "Theophilus Harlow",
+      "ru": "Теофил Харлоу"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
   }
 ]

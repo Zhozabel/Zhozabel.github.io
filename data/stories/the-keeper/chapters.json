@@ -1,0 +1,16 @@
+[
+  {
+    "id": "chapter-01",
+    "title": {
+      "en": "Chapter 1: The Orphanage Girl",
+      "ru": "Глава 1: Девочка из приюта"
+    },
+    "date": "2026-12-01",
+    "cover": "data/system/empty-picture.png",
+    "files": {
+      "en": "data/stories/the-keeper/chapters/chapter-01-en.md",
+      "ru": "data/stories/the-keeper/chapters/chapter-01-ru.md"
+    },
+    "illustrations": []
+  }
+]

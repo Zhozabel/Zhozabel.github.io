@@ -778,5 +778,44 @@
     },
     "portrait": "",
     "file": ""
+  },
+  {
+    "id": "juliette-stewart",
+    "name": {
+      "en": "Juliette Stewart",
+      "ru": "Джульетта Стюарт"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "alice-kane",
+    "name": {
+      "en": "Juliette Kane",
+      "ru": "Джульетта Кейн"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
+  },
+  {
+    "id": "maggie-turner",
+    "name": {
+      "en": "Maggie Turner",
+      "ru": "Мэгги Тёрнер"
+    },
+    "fandom": {
+      "en": "Hogwarts: Legacy",
+      "ru": "Хогвартс: Наследие"
+    },
+    "portrait": "",
+    "file": ""
   }
 ]
