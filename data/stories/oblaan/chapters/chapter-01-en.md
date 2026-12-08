@@ -20,7 +20,7 @@ yield to weakness.
 Straightening her back, she drew in a deep breath of ice-cold air. The Shout tore from the very depths of her soul,
 sundering the silence and shaking the heavens:
 
-"LOK VAH KOOR!"
+‘LOK VAH KOOR!’
 
 Mountain ridges trembled, the air rang like a taut string, and in an instant the blizzard scattered, clearing the path
 to the summit of the Throat of the World.
@@ -33,7 +33,7 @@ exhausted body.
 At last, the Word Wall loomed ahead, etched with ancient Dragon runes. Dovahkiin let out a breath of relief as her boots
 touched flat stone. Her warm breath dissolved instantly into the freezing air.
 
-"Dovahkiin… you come to the summit once more."
+‘Dovahkiin… you come to the summit once more.’
 
 The voice echoed from above — deep, layered, resonating as if from everywhere at once. The air quivered beneath heavy
 wingbeats, and Paarthurnax descended onto the stone. Slowly, with quiet majesty. Snow scattered beneath his talons. His
@@ -44,23 +44,23 @@ haft.
 
 The dragon lowered his head.
 
-"I have waited for you, Dovahkiin." He paused, studying her intently. "I feel it… faas. Fear. But not of me." His voice
-softened. "You were brought here by the words of men."
+‘I have waited for you, Dovahkiin.’ He paused, studying her intently. ‘I feel it… faas. Fear. But not of me.’ His voice
+softened. ‘You were brought here by the words of men.’
 
 A subtle shift of his leathery wings stirred a cloud of snow dust.
 
-"I know why you have come. They wish for you to kill me. And perhaps… they are right."
+‘I know why you have come. They wish for you to kill me. And perhaps… they are right.’
 
 The girl tightened her grip on her weapon. Paarthurnax continued:
 
-"Zu’u dovah. I am a dragon. My nature is power… and destruction." He turned his gaze toward the horizon. "But every dov
+‘Zu’u dovah. I am a dragon. My nature is power… and destruction.’ He turned his gaze toward the horizon. ‘But every dov
 may choose: to yield to it, or to overcome it. Tell me, Dovahkiin… what is better: to be born good, or to overcome your
-evil nature through great effort?"
+evil nature through great effort?’
 
 The silence between them stretched taut, like a chord suspended before resolution.
 
-"Krosis… if my end is your choice…" The dragon rested his head on the snow, prepared to accept death without a fight. "
-Let it be your choice alone."
+‘Krosis… if my end is your choice…’ The dragon rested his head on the snow, prepared to accept death without a fight. ‘
+Let it be your choice alone.’
 
 The Nord stood motionless, unable to tear her gaze away from the ancient dragon. The battleaxe hung poised above his
 head — one more second, and the lethal strike would descend.
@@ -80,17 +80,18 @@ her stronger than any oath.
 
 The dragon gently lowered his snout and touched her face.
 
-"Drem yol lok, Dovahkiin… peace." His voice was soft, almost gentle. "Why shed useless tears upon the snows of the
-Throat of the World?"
+‘Drem yol lok, Dovahkiin… peace.’ His voice was soft, almost gentle. ‘Why shed useless tears upon the snows of the
+Throat of the World?’
 
 Dovahkiin sobbed and cupped his snout in her hands, pressing her forehead against the cold scales. Her shoulders shook
 with ragged weeping.
 
-"Krosis… Paarthurnax…" The words barely squeezed past her throat. "I’m sorry… Zu’u… I can’t…"
+‘Krosis… Paarthurnax…’ The words barely squeezed past her throat. ‘I’m sorry… Zu’u… I can’t…’
+
 Her trembling fingers slid along his snout, tenderly and carefully stroking the rough hide.
 Paarthurnax said nothing. He simply lowered one wing slightly, shielding her from the freezing wind.
 
-<p style="text-align:center">***</p>
+<p style=’text-align:center’>***</p>
 
 Through the mist and swirling snow atop High Hrothgar, two figures could barely be distinguished — dragon and mortal, frozen side by side as if plucked from time itself.
 The snow fell thicker, veiling them from the world, while the wind carried only a single word into the abyss:
