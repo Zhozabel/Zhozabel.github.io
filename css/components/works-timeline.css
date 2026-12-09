@@ -311,18 +311,18 @@
    Планшеты и мобильные экраны
 ======================================== */
 
-@media (max-width: 600px) {
-  .works-timeline {
-    padding-left: 38px;
-  }
+ @media (max-width: 600px) {
+   .works-timeline {
+     padding-left: 38px;
+   }
 
-  .works-timeline::before {
-    left: 12px;
-  }
+   .works-timeline::before {
+     left: 12px;
+   }
 
-  .works-year::before {
-    left: -33px;
-  }
+   .works-year::before {
+     left: -34px;
+   }
 
   .works-year__header {
     padding: 12px;
@@ -365,26 +365,26 @@
   .story_card_chapters {
     font-size: 12px;
   }
-}
+ }
 
 /* ========================================
    Узкие мобильные экраны
 ======================================== */
 
-@media (max-width: 380px) {
-  .works-timeline {
-    padding-left: 30px;
-  }
+ @media (max-width: 380px) {
+   .works-timeline {
+     padding-left: 30px;
+   }
 
-  .works-timeline::before {
-    left: 8px;
-  }
+   .works-timeline::before {
+     left: 9px;
+   }
 
-  .works-year::before {
-    left: -27px;
-    width: 12px;
-    height: 12px;
-  }
+   .works-year::before {
+     left: -26px;
+     width: 12px;
+     height: 12px;
+   }
 
   .works-year__header {
     gap: 8px;
