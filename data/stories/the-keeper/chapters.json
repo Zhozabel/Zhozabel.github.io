@@ -11,6 +11,16 @@
       "en": "data/stories/the-keeper/chapters/chapter-01-en.md",
       "ru": "data/stories/the-keeper/chapters/chapter-01-ru.md"
     },
-    "illustrations": []
+    "illustrations": [
+      {
+        "position": 13,
+        "src": "images/fanfics/the-keeper-legacy/illustrations/chapter-1.jpg",
+        "caption": {
+          "en": "",
+          "ru": ""
+        },
+        "size": "large"
+      }
+    ]
   }
 ]
