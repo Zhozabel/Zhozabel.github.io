@@ -8179,6 +8179,24 @@
     "blur": false
   },
   {
+    "id": "2026-06",
+    "image": "images/artworks/2026/2026-06.webp",
+    "characters": [
+      "ominis-gaunt",
+      "juliette-stewart",
+      "sebastian-sallow"
+    ],
+    "fandom": {
+      "en": "Hogwarts. Legacy",
+      "ru": "Хогвартс. Наследие"
+    },
+    "author": null,
+    "year": 2026,
+    "rating": "G",
+    "warnings": [],
+    "blur": false
+  },
+  {
     "id": "2026-04",
     "image": "images/artworks/2026/2026-04.webp",
     "characters": [
