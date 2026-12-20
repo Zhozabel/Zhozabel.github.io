@@ -1,0 +1,86 @@
+{
+  "intro": {
+    "en": "Explore the participants' artworks, meet the character behind the challenge and discover the results.",
+    "ru": "Здесь можно познакомиться с работами участников, узнать историю персонажа и посмотреть результаты конкурса."
+  },
+  "id": "dtiys-2026",
+  "year": 2026,
+  "title": {
+    "en": "DTIYS 2026",
+    "ru": "DTIYS 2026"
+  },
+  "about": {
+    "duration": 1.5,
+    "views": 1300,
+    "reposts": 40,
+    "artists": 14,
+    "description": {
+      "en": "The challenge brought together artists with different styles and approaches to the same character.",
+      "ru": "Челлендж объединил художников с разными стилями и подходами к изображению одного персонажа."
+    }
+  },
+  "character": {
+    "name": {
+      "en": "Kaa-sama (Tsuki Shuuki)",
+      "ru": "Матушка (Цуки Шууки)"
+    },
+    "description": {
+      "en": "Tsuki is one of the ten members of the Shuuki Clan, which serves the Cyclical Beings. She is the medium of the 10th Cyclical Being of the Lower Path — the patron of passion, lust, and carnal pleasures. Through her pact with this being, Tsuki gained eternal youth and great power. She is also the mistress of the Moon Temple, located on Moon Island.",
+      "ru": "Цуки — одна из десяти представительниц клана Шууки, служащего Циклическим существам. Она медиум 10-го Циклического существа Нижнего Пути — покровителя страсти, похоти и плотских утех. Благодаря заключённому с ним союзу Цуки обрела вечную молодость и могущество. Является хозяйкой Лунного храма, расположенного на Острове Луны."
+    },
+    "appearance": {
+      "en": "Kaa-sama is a beautiful, slender woman with an unusual appearance. She has long, completely colourless white hair, part of which is styled into two large side buns, and red eyes framed by thick, fluffy black eyelashes. Her hair is adorned with numerous golden ornaments. Kaa-sama wears luxurious, layered red garments decorated with symbols of the Cyclical Beings of the Lower Path.",
+      "ru": "Матушка — красивая стройная женщина с нестандартной внешностью. У неё длинные, совершенно бесцветные белые волосы, часть которых собрана в два больших пучка по бокам головы, и красные глаза, обрамлённые пушистыми чёрными ресницами. В волосах женщины множество золотых украшений. Матушка носит богатые красные многослойные одежды, украшенные символикой Циклических существ Нижнего Пути."
+    },
+    "personality": {
+      "en": "Tsuki is a reserved, calm, and level-headed woman. She is highly self-assured and stubborn, partly due to the power bestowed upon her. Many respect her, while some fear her and even grovel before her.\n\nDespite this, Tsuki is kind-hearted and welcoming towards her adopted daughters. The nuns speak of her as a kind, gentle, and loving person who looks after them and showers them with affection and gifts. Her devotion to her adopted daughters is also rooted in the guilt she carries over a tragedy from her past.",
+      "ru": "Цуки — сдержанная, спокойная и рассудительная женщина. Она очень самоуверенна и упряма, отчасти из-за дарованной ей силы. Многие её уважают, некоторые побаиваются и даже пресмыкаются перед ней.\n\nНесмотря на это, Цуки добросердечна и открыта со своими приёмными дочерьми. Монахини говорят о ней как о добром, нежном и любящем человеке, который заботится о них и балует. Забота о приёмных дочерях также связана с чувством вины за трагедию из её прошлого."
+    }
+  },
+  "scoring": {
+    "judges": 5,
+    "places": 3,
+    "nullValue": 0,
+    "lowerScoreWins": true,
+    "description": {
+      "en": "Each judge selected the three entries they considered the best, assigning them first, second, and third place.\n\nThe final results took into account both the rankings awarded by individual judges and the overall level of support each entry received from the jury. If an entry did not make a particular judge's top three, it was assigned a notional ranking immediately below the last-ranked finalist. In other words, if N entries were competing for the prize places, an entry that received no ranking from a judge was assigned a score of N + 1.\n\nThe rankings assigned by all judges were then added together and divided by the total number of judges. This gave each entry an average contest ranking. The lower the resulting value, the higher the entry's position in the final ranking.\n\nThis approach made it possible to account not only for how highly each entry was ranked by individual judges, but also for the breadth of support it received across the jury.",
+      "ru": "Каждый судья выбирал три лучшие, по его мнению, работы и присваивал им места: первое, второе и третье.\n\nПри подсчёте результатов учитывались как присуждённые места, так и общая поддержка работы со стороны жюри. Если работа не попадала в тройку конкретного судьи, ей присваивалось условное место, следующее за последним местом среди финалистов. Иными словами, при наличии N работ, претендующих на призовые места, отсутствие голоса оценивалось как N + 1.\n\nОценки всех судей складывались и делились на общее количество судей. Таким образом, для каждой работы рассчитывалось среднее конкурсное место. Чем меньше итоговое значение, тем выше позиция работы в рейтинге.\n\nТакой подход позволил учесть не только высоту индивидуальных оценок, но и широту поддержки каждой работы среди членов жюри."
+    }
+  },
+  "prizes": {
+    "first": {
+      "title": {
+        "en": "1st place",
+        "ru": "Первое место"
+      },
+      "description": {
+        "en": "A fully rendered illustration (half-body or 3/4 view) featuring one or two characters.",
+        "ru": "Полноценная иллюстрация (пол-тела или 3/4) с одним или двумя персонажами."
+      }
+    },
+    "second": {
+      "title": {
+        "en": "2nd place",
+        "ru": "Второе место"
+      },
+      "description": {
+        "en": "A fully rendered illustration (half-body or 3/4 view) featuring one character.",
+        "ru": "Полноценная иллюстрация (пол-тела или 3/4) с одним персонажем."
+      }
+    },
+    "third": {
+      "title": {
+        "en": "3rd place",
+        "ru": "Третье место"
+      },
+      "description": {
+        "en": "A character headshot or icon of the winner’s choice.",
+        "ru": "Хэдшот или иконка выбранного персонажа."
+      }
+    },
+    "everyone": {
+      "en": "During the event, every participant's artwork was featured on the organizer's Telegram channel with full credit given to its creator.",
+      "ru": "Во время проведения конкурса работа каждого участника была опубликована в Telegram-канале организатора с обязательным указанием авторства."
+    }
+  }
+}

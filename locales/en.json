@@ -308,25 +308,19 @@
   },
   "dtiys": {
     "category": "Events & Contests",
-    "title": "DTIYS · 2024",
-    "intro": "Explore the participants' artworks, meet the character behind the challenge and discover the results.",
     "about": {
       "title": "About the challenge",
       "duration": "months for submissions",
       "views": "views of the announcement",
       "reposts": "reposts",
-      "artists": "participating artists",
-      "description": "The challenge brought together artists with different styles and approaches to the same character."
+      "artists": "participating artists"
     },
     "character": {
       "title": "The character"
     },
     "winners": {
       "title": "Winners",
-      "description": "Five people evaluated the artworks: four invited judges and the challenge organizer."
-    },
-    "additional": {
-      "title": "Additional places"
+      "description": "The artworks were evaluated by the challenge judges."
     },
     "participants": {
       "title": "Other participants"
@@ -337,6 +331,7 @@
     "card": {
       "placeSuffix": " place",
       "average": "Average",
+      "totalScore": "Total score",
       "profile": "Artist profile"
     },
     "reviews": {
@@ -345,6 +340,7 @@
         "artTeacher": "Drafting & Fine Arts Teacher",
         "graphicDesigner": "Graphic Designer",
         "selfTaughtArtist": "Self-taught Artist",
+        "digitalArtist": "Digital Artist",
         "independentExpert": "Independent Expert"
       }
     }

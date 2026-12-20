@@ -1,5 +1,8 @@
-
 {
+  "intro": {
+    "en": "Explore the participants' artworks, meet the character behind the challenge and discover the results.",
+    "ru": "Здесь можно познакомиться с работами участников, узнать историю персонажа и посмотреть результаты конкурса."
+  },
   "id": "dtiys-2024",
   "year": 2024,
   "title": {

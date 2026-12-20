@@ -1,11 +1,14 @@
 
 /* ========================================
-   DTIYS 2024
+   DTIYS
 ======================================== */
 
 const dtiysWinners = document.querySelector("#dtiys-winners");
 const dtiysAdditional = document.querySelector("#dtiys-additional");
 const dtiysParticipants = document.querySelector("#dtiys-participants");
+// Определяем год конкурса по атрибуту HTML.
+// Если атрибут не указан, используем 2024 для старой страницы.
+const dtiysYear = document.querySelector("main")?.dataset.dtiysYear || "2024";
 
 
 /* ========================================
@@ -188,6 +191,7 @@ function createReviewsBlock(reviews) {
 
 
 // Создаёт карточку победителя.
+// Создаёт карточку победителя.
 function createWinnerCard(participant, link, info, profile) {
   const artworkCard = createElement(
     "article",
@@ -202,13 +206,29 @@ function createWinnerCard(participant, link, info, profile) {
     `${participant.place}${getTranslation("dtiys.card.placeSuffix", " place")}`
   );
 
-  const score = createElement(
-    "span",
-    "dtiys_card_score",
-    `${getTranslation("dtiys.card.average", "Average")}: ${participant.averageScore.toFixed(1)}`
-  );
+  // Выбираем балл для отображения.
+  let score = null;
 
-  meta.append(place, score);
+  if (typeof participant.totalScore === "number") {
+    score = createElement(
+      "span",
+      "dtiys_card_score",
+      `${getTranslation("dtiys.card.totalScore", "Total score")}: ${participant.totalScore}`
+    );
+  } else if (typeof participant.averageScore === "number") {
+    score = createElement(
+      "span",
+      "dtiys_card_score",
+      `${getTranslation("dtiys.card.average", "Average")}: ${participant.averageScore.toFixed(1)}`
+    );
+  }
+
+  meta.append(place);
+
+  if (score) {
+    meta.append(score);
+  }
+
   info.append(meta);
   artworkCard.append(link, info, profile);
 
@@ -224,7 +244,6 @@ function createWinnerCard(participant, link, info, profile) {
 
   return card;
 }
-
 
 // Создаёт карточку участника.
 function createParticipantCard(participant, gifts) {
@@ -295,8 +314,7 @@ function createParticipantCard(participant, gifts) {
   // Для победителей используем расширенную карточку с отзывами.
   if (
     participant.category === "winner" &&
-    participant.place &&
-    typeof participant.averageScore === "number"
+    participant.place
   ) {
     return createWinnerCard(
       participant,
@@ -328,9 +346,13 @@ function renderParticipants(data, gifts) {
   // Контейнеры для разных категорий участников.
   const groups = {
     winner: dtiysWinners,
-    additional: dtiysAdditional,
     participant: dtiysParticipants
   };
+
+// Добавляем дополнительные места только если такой контейнер есть.
+  if (dtiysAdditional) {
+    groups.additional = dtiysAdditional;
+  }
 
   // Очищаем контейнеры перед повторной отрисовкой.
   Object.values(groups).forEach(container => {
@@ -373,8 +395,8 @@ async function loadDtiys() {
       participantsResponse,
       giftsResponse
     ] = await Promise.all([
-      fetch("../../data/dtiys/dtiys-2024/event.json"),
-      fetch("../../data/dtiys/dtiys-2024/participants.json"),
+      fetch(`../../data/dtiys/dtiys-${dtiysYear}/event.json`),
+      fetch(`../../data/dtiys/dtiys-${dtiysYear}/participants.json`),
       fetch("../../data/gifts.json")
     ]);
 
@@ -427,9 +449,9 @@ async function loadDtiys() {
     // Показываем сообщение об ошибке в галереях.
     const containers = [
       dtiysWinners,
-      dtiysAdditional,
-      dtiysParticipants
-    ];
+      dtiysParticipants,
+      dtiysAdditional
+    ].filter(Boolean);
 
     containers.forEach(container => {
       if (!container) {
@@ -464,10 +486,6 @@ document.addEventListener("languageChanged", () => {
    INIT
 ======================================== */
 
-if (
-  dtiysWinners &&
-  dtiysAdditional &&
-  dtiysParticipants
-) {
+if (dtiysWinners && dtiysParticipants) {
   loadDtiys();
 }

@@ -1,5 +1,37 @@
 [
   {
+    "id": "for-me-148",
+    "type": "image",
+    "image": "images/gifts/for-me-148.webp",
+    "characters": [
+      "tsuki-shuuki"
+    ],
+    "fandom": {
+      "en": "Naruto",
+      "ru": "Наруто"
+    },
+    "author": "DAWN",
+    "rating": "G",
+    "warnings": [],
+    "blur": false
+  },
+  {
+    "id": "for-me-147",
+    "type": "image",
+    "image": "images/gifts/for-me-147.webp",
+    "characters": [
+      "tsuki-shuuki"
+    ],
+    "fandom": {
+      "en": "Naruto",
+      "ru": "Наруто"
+    },
+    "author": "Аконит",
+    "rating": "G",
+    "warnings": [],
+    "blur": false
+  },
+  {
     "id": "for-me-146",
     "type": "image",
     "image": "images/gifts/for-me-146.webp",
