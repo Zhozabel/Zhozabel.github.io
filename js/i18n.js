@@ -79,9 +79,15 @@ document.querySelectorAll("[data-lang-switch]").forEach((button) => {
   });
 });
 
+const urlLanguage = new URLSearchParams(window.location.search)
+  .get("lang");
+
 const savedLanguage = localStorage.getItem(LANGUAGE_KEY);
-const initialLanguage = SUPPORTED_LANGUAGES.includes(savedLanguage)
-  ? savedLanguage
-  : DEFAULT_LANGUAGE;
+
+const initialLanguage = SUPPORTED_LANGUAGES.includes(urlLanguage)
+  ? urlLanguage
+  : SUPPORTED_LANGUAGES.includes(savedLanguage)
+    ? savedLanguage
+    : DEFAULT_LANGUAGE;
 
 setLanguage(initialLanguage);
