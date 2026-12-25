@@ -263,7 +263,7 @@ function createParticipantCard(participant, gifts) {
   const link = document.createElement("a");
 
   link.className = "dtiys_card_link";
-  link.href = `../viewer.html?source=dtiys&id=${encodeURIComponent(participant.giftId)}`;
+  link.href = `../viewer.html?source=dtiys&year=${dtiysYear}&id=${encodeURIComponent(participant.giftId)}`;
 
   link.setAttribute(
     "aria-label",

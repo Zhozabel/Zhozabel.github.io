@@ -671,15 +671,19 @@ function showNext() {
 // ЗАГРУЗКА DTIYS
 // ========================================
 
-async function loadDtiysItems() {
+async function loadDtiysItems(year = "2024") {
+  const participantsUrl = year === "2024"
+    ? "../data/dtiys/dtiys-2024.json"
+    : `../data/dtiys/dtiys-${year}/participants.json`;
+
   const [dtiysResponse, giftsResponse] = await Promise.all([
-    fetch("../data/dtiys/dtiys-2024.json"),
+    fetch(participantsUrl),
     fetch("../data/gifts.json")
   ]);
 
   if (!dtiysResponse.ok) {
     throw new Error(
-      `Не удалось загрузить DTIYS: ${dtiysResponse.status}`
+      `Не удалось загрузить участников DTIYS ${year}: ${dtiysResponse.status}`
     );
   }
 
@@ -702,7 +706,6 @@ async function loadDtiysItems() {
     throw new Error("gifts.json должен содержать массив.");
   }
 
-  // Собираем работы в порядке, заданном в DTIYS JSON.
   return dtiysData.participants
     .map(participant => {
       const gift = giftsData.find(
@@ -711,7 +714,7 @@ async function loadDtiysItems() {
 
       if (!gift) {
         console.warn(
-          `DTIYS: работа не найдена для "${participant.name}"`,
+          `DTIYS ${year}: работа не найдена для "${participant.name}"`,
           participant.giftId
         );
 
@@ -720,6 +723,7 @@ async function loadDtiysItems() {
 
       return {
         ...gift,
+        id: participant.giftId,
         dtiys: participant
       };
     })
@@ -731,6 +735,7 @@ async function loadData() {
 
   const requestedSource = params.get("source") || "artworks";
   const requestedId = params.get("id");
+  const requestedYear = params.get("year") || "2024";
   const requestedCharacter = params.get("character");
 
   currentSource =
@@ -746,7 +751,7 @@ async function loadData() {
 
 // DTIYS загружается из двух JSON-файлов.
     if (currentSource === "dtiys") {
-      currentItems = await loadDtiysItems();
+      currentItems = await loadDtiysItems(requestedYear);
 
     } else {
       // Обычные источники загружаются по прежней схеме.
