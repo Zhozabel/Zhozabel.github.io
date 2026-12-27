@@ -128,7 +128,7 @@ Inside his frock-coat pocket, a sheet of parchment folded into quarters rustled 
 
 *Apply to Professor Weasley for the particulars.*
 
-*Professor Phineas Nigellus Black, Headmaster.*
+*Professor Phineas Nigellus Black, Headmaster*
 
 Eleazar had suspected there was a catch from the very start. If the Ministry was involved, this was clearly no ordinary affair, though the true motives behind it still eluded him. All the same, however infuriating Black might be — and he managed to infuriate the entirety of Hogwarts, without exaggeration — Fig was here, fetching a girl who had attracted the attention of those in high places from the care of a woman whose solicitude appeared to end precisely where her own self-interest began.
 
