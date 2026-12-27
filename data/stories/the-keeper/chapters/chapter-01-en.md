@@ -70,6 +70,8 @@ The woman raked her with a disapproving gaze: the smudged face, the faded, dirt-
 
 Juliet didn't argue. She turned on her heel and walked silently back towards the brick building of the orphanage.
 
+<p style="text-align:center">***</p>
+
 The washroom was cooler, smelling of cheap lye soap and damp plaster. Juliet spent a long while splashing lukewarm water from a pitcher onto her face, washing away the dust and sweat, before setting about scrubbing her palms fiercely with a stiff-bristled brush. If someone really had come for her, she had no intention of looking entirely like a street urchin. The scrapes, fresh grass cuts, and old calluses weren't going anywhere, but at least the dirt would be gone from under her nails.
 
 Drying herself with a rough honeycomb towel, she pulled her one decent dress from the communal chest in the corner of the washroom — dark blue, simple in cut but neat, and still fitting her well. Several years ago, a wealthy benefactor had visited the orphanage and paid a tailor to make clothes for all the children. Since then, Juliet had treasured the dress, taking it out only on the rarest, almost festive occasions. Today, she supposed, qualified.
